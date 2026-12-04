@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:03:36Z",
+ "generated_at": "2026-12-04T01:30:54Z",
  "categories": {
   "机构报告": [
    {
@@ -48,7 +48,7 @@
     "name": "FutureThink 未来智库",
     "sub": "宏观趋势",
     "status": "ok",
-    "count": 15,
+    "count": 14,
     "error": ""
    }
   ],
@@ -166,7 +166,7 @@
     "name": "虎嗅网",
     "sub": "虎嗅网",
     "status": "ok",
-    "count": 6,
+    "count": 10,
     "error": ""
    },
    {
