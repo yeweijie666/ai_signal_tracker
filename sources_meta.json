@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T01:30:54Z",
+ "generated_at": "2026-12-05T08:23:19Z",
  "categories": {
   "机构报告": [
    {
@@ -48,7 +48,7 @@
     "name": "FutureThink 未来智库",
     "sub": "宏观趋势",
     "status": "ok",
-    "count": 14,
+    "count": 15,
     "error": ""
    }
   ],
@@ -85,7 +85,7 @@
     "name": "GitHub Trending (llm)",
     "sub": "",
     "status": "ok",
-    "count": 16,
+    "count": 11,
     "error": ""
    },
    {
